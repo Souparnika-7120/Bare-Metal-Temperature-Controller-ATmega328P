@@ -105,7 +105,7 @@ UART configuration: 9600 baud, 8 data bits, no parity, 1 stop bit (8N1).
 
 ## Simulation
 
-**Wokwi Project:** [Insert your Wokwi simulation link here]
+**Wokwi Project:** https://wokwi.com/projects/482906220997675009
 
 ## Project Limitations
 
